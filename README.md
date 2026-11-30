@@ -8,7 +8,7 @@ SEO Spam Checker is a free, open-source Claude skill (`ai-spam-check`) that esti
 
 - **SEO experts** who want to protect themselves from Google spam and core updates.
 - **Content teams and writers** who draft with AI and want each article checked before it goes live.
-- **Founders and marketers** planning programmatic SEO, location pages, comparison pages or translations at scale.
+- **Founders and marketers with large websites** planning programmatic SEO, location pages, comparison pages or translations at scale.
 - **Agencies and freelancers** who need an evidence-backed audit to hand to a client.
 - **Site owners** who lost traffic after an update and want to know where the problem sits before changing anything.
 - **Affiliate and niche site publishers** checking for thin affiliation, link problems and trust gaps.
