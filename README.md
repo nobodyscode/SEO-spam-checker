@@ -4,6 +4,16 @@ Protect your website and content from accidental AI spam triggers that can happe
 
 SEO Spam Checker is a free, open-source Claude skill (`ai-spam-check`) that estimates how likely a website or a draft is to be treated by Google as AI-scaled content or spam, shows the evidence, and warns before risky content is published.
 
+## Who is this for
+
+- **SEO experts** who want to protect themselves from Google spam and core updates.
+- **Content teams and writers** who draft with AI and want each article checked before it goes live.
+- **Founders and marketers** planning programmatic SEO, location pages, comparison pages or translations at scale.
+- **Agencies and freelancers** who need an evidence-backed audit to hand to a client.
+- **Site owners** who lost traffic after an update and want to know where the problem sits before changing anything.
+- **Affiliate and niche site publishers** checking for thin affiliation, link problems and trust gaps.
+- **Developers** building content pipelines who want a check inside the same session that writes the pages.
+
 ## What it does
 
 - **Site audit.** Reads the sitemap, samples every page family and measures templated text, near-duplicate pages, publishing bursts, bulk translations, keyword and link density, authorship, affiliate links and hidden text. Then it reads the pages and rates 24 signals across scale, originality, E-E-A-T, classic spam and monetisation.
