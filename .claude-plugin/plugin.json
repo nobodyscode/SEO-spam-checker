@@ -1,0 +1,22 @@
+{
+  "name": "ai-spam-check",
+  "displayName": "AI Spam Check",
+  "version": "1.0.0",
+  "description": "Estimate how likely a site or a draft is to be treated by Google as AI-scaled content or spam, with an independent auditor and a warning before risky content is published.",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "spam",
+    "scaled-content",
+    "ai-content",
+    "e-e-a-t",
+    "google-updates",
+    "content-audit"
+  ],
+  "author": {
+    "name": "LinkGecko",
+    "url": "https://linkgecko.com"
+  },
+  "homepage": "https://github.com/nobodyscode/SEO-spam-checker#readme",
+  "repository": "https://github.com/nobodyscode/SEO-spam-checker"
+}

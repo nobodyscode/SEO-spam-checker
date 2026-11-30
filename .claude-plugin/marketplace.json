@@ -1,0 +1,14 @@
+{
+  "name": "seo-spam-checker",
+  "owner": {
+    "name": "LinkGecko",
+    "url": "https://linkgecko.com"
+  },
+  "plugins": [
+    {
+      "name": "ai-spam-check",
+      "source": "./",
+      "description": "Estimate how likely a site or a draft is to be treated by Google as AI-scaled content or spam, with an independent auditor and a warning before risky content is published."
+    }
+  ]
+}
